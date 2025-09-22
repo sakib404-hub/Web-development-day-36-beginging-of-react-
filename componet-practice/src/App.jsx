@@ -1,6 +1,7 @@
 import './App.css'
 import Student from './Student'
 import Book from './Book'
+import Movie from './Movie';
 
 function App() {
 
@@ -17,8 +18,33 @@ function App() {
     { id: 10, name: 'The Alchemist', author: 'Paulo Coelho', type: 'Philosophical Fiction' }
   ];
 
+  const movies = [
+    { id: 11, name: 'Inception', director: 'Christopher Nolan', genre: 'Sci-Fi Thriller' },
+    { id: 12, name: 'The Dark Knight', director: 'Christopher Nolan', genre: 'Superhero' },
+    { id: 13, name: 'Interstellar', director: 'Christopher Nolan', genre: 'Sci-Fi Drama' },
+    { id: 14, name: 'The Shawshank Redemption', director: 'Frank Darabont', genre: 'Drama' },
+    { id: 15, name: 'Fight Club', director: 'David Fincher', genre: 'Psychological Thriller' },
+    { id: 16, name: 'Forrest Gump', director: 'Robert Zemeckis', genre: 'Drama/Romance' },
+    { id: 17, name: 'The Matrix', director: 'The Wachowskis', genre: 'Sci-Fi Action' },
+    { id: 18, name: 'Gladiator', director: 'Ridley Scott', genre: 'Historical Drama' },
+    { id: 19, name: 'Titanic', director: 'James Cameron', genre: 'Romance/Drama' },
+    { id: 20, name: 'The Lion King', director: 'Roger Allers & Rob Minkoff', genre: 'Animation' }
+  ];
+
+
   return (
     <div>
+      <h1>Movies</h1>
+      {
+        movies.map((movie) => {
+          return <Movie
+            key={movie.id}
+            name={movie.name}
+            director={movie.director}
+            genre={movie.genre}>
+          </Movie>
+        })
+      }
       <h1>Books</h1>
       {
         books

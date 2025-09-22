@@ -6,13 +6,16 @@ export default function Book(props) {
     return (
         <div className='book'>
             <p>
-                <strong>Title : {name}</strong>
+                <strong>Title :</strong>
+                {name}
             </p>
             <p>
-                <strong>Author : {author}</strong>
+                <strong>Author : </strong>
+                {author}
             </p>
             <p>
-                <strong> Genre : {type}</strong>
+                <strong> Genre : </strong>
+                {type}
             </p>
         </div>
     );
